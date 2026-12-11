@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+Thumbs.db
+/data/
+*.parquet
+*.csv
+*.geojson
+raw_data_profiling.html
+stage_1_pickup_map.html
+stage_1_manager_treemap.html
+stage_1_exports/
