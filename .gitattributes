@@ -1,0 +1,8 @@
+*.ipynb text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv -text
+*.sha256 text eol=lf
+*.gz binary
+*.html -text
+*.geojson -text
