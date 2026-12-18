@@ -6,11 +6,8 @@ __pycache__/
 .env
 .DS_Store
 Thumbs.db
-/data/
 *.parquet
-*.csv
-*.geojson
-raw_data_profiling.html
-stage_1_pickup_map.html
-stage_1_manager_treemap.html
-stage_1_exports/
+/data/NYC_Taxi_TLC/sample_????-??.csv
+/data/NYC_Taxi_TLC/nyc_taxi_raw_sample.csv
+/data/NYC_Taxi_TLC/nyc_taxi_raw_sample.csv.tmp
+/data/NYC_Taxi_TLC/stage_1_exports/nyc_taxi_cleaned.csv
