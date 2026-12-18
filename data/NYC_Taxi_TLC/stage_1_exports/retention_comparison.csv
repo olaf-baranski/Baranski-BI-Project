@@ -1,0 +1,47 @@
+population,months_since_first_observation,eligible_routes,retention_pct
+All eligible routes,1,15118,30.639
+All eligible routes,2,14931,31.17
+All eligible routes,3,14748,30.8991
+All eligible routes,4,14549,31.3836
+All eligible routes,5,14347,30.8915
+All eligible routes,6,14165,30.3636
+All eligible routes,7,14022,30.3808
+All eligible routes,8,13886,31.1177
+All eligible routes,9,13820,30.9407
+All eligible routes,10,13639,30.7354
+All eligible routes,11,13335,30.4237
+All eligible routes,12,13013,30.2006
+All eligible routes,13,12625,28.7525
+All eligible routes,14,12265,23.4244
+All eligible routes,15,11854,6.7825
+All eligible routes,16,11442,8.8883
+All eligible routes,17,11001,13.4079
+All eligible routes,18,10467,16.9485
+All eligible routes,19,9770,19.8669
+All eligible routes,20,8946,23.9213
+All eligible routes,21,8024,28.6391
+All eligible routes,22,6667,31.4534
+All eligible routes,23,5046,37.8319
+Routes with 5+ trips,1,5549,73.689
+Routes with 5+ trips,2,5549,74.4098
+Routes with 5+ trips,3,5549,73.2024
+Routes with 5+ trips,4,5549,73.689
+Routes with 5+ trips,5,5549,71.8868
+Routes with 5+ trips,6,5549,70.7515
+Routes with 5+ trips,7,5549,70.5352
+Routes with 5+ trips,8,5549,71.5264
+Routes with 5+ trips,9,5549,71.2381
+Routes with 5+ trips,10,5549,69.9405
+Routes with 5+ trips,11,5548,68.9438
+Routes with 5+ trips,12,5547,66.6847
+Routes with 5+ trips,13,5546,62.6397
+Routes with 5+ trips,14,5542,49.7654
+Routes with 5+ trips,15,5538,12.8205
+Routes with 5+ trips,16,5528,16.7149
+Routes with 5+ trips,17,5515,24.7507
+Routes with 5+ trips,18,5496,30.5495
+Routes with 5+ trips,19,5445,34.123
+Routes with 5+ trips,20,5333,38.9087
+Routes with 5+ trips,21,5159,43.4968
+Routes with 5+ trips,22,4767,43.2977
+Routes with 5+ trips,23,4049,46.5547

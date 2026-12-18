@@ -1,0 +1,17 @@
+metric,value
+Raw records,546227.0
+Rejected records,3.0
+Financial records,546224.0
+Operational records,537713.0
+Route analysis records,531698.0
+Unique eligible routes,15303.0
+RFM routes,5549.0
+RFM trips,515837.0
+Total reported amount,10354773.67
+RFM monetary value,9347452.77
+Zero passengers,10235.0
+Missing passenger count,6272.0
+Eligible card trips,390460.0
+Recorded card tips,1176019.18
+Eligible card total,7794299.16
+Card tip share (%),15.09

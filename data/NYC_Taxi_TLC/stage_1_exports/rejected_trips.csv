@@ -1,0 +1,4 @@
+source_file,source_row_number,vendor_id,tpep_pickup_datetime,tpep_dropoff_datetime,passenger_count,trip_distance,ratecode_id,store_and_fwd_flag,pu_location_id,do_location_id,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surcharge,total_amount,congestion_surcharge,rejection_reason
+yellow_tripdata_2019-01.parquet,37800,2,2018-12-31 15:55:17,2019-01-01 15:52:02,6,4.94,1,N,232,141,1,17.5,0.5,0.5,3.76,0.0,0.3,22.56,,Outside study period
+yellow_tripdata_2019-05.parquet,2147800,2,2008-12-31 23:17:32,2009-01-01 00:11:38,1,20.51,2,N,132,261,1,52.0,0.0,0.5,11.06,0.0,0.3,66.36,2.5,Outside study period
+yellow_tripdata_2019-06.parquet,2407000,2,2009-01-01 00:35:41,2009-01-01 00:58:21,5,2.55,1,N,209,234,2,13.0,0.0,0.5,0.0,0.0,0.3,16.3,2.5,Outside study period
